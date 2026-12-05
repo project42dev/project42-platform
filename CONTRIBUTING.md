@@ -23,8 +23,8 @@ must not disclose hosted Project 42 operational information.
 
 5. Explain compatibility, migration, accessibility, privacy, and rollback effects in
    the pull request. A public contract change also requires a changelog entry.
-6. Use a conventional commit subject and include the applicable `AB#<id>` when the
-   contribution is associated with the Project 42 Azure DevOps backlog.
+6. Use a conventional commit subject and reference the GitHub issue as `project42dev/project42-platform#<number>`
+   when applicable. Retain any existing Project 42 Boards link.
 
 Maintainers merge reviewed pull requests. Direct commits to protected branches are not
 part of the supported workflow.
